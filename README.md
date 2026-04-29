@@ -890,32 +890,32 @@ The film industry generates billions annually based on intuition and experience.
 ## Appendix B: Visualization Catalog
 
 ### B.1 Main Dashboard Views
-* input image: <img src="./images/Full Dashboard.png" style="border: 2px solid black"/>
+*  <img src="./images/Full Dashboard.png" style="border: 2px solid black"/>
 
 **View 1: Overview Page**
 - 4 KPI cards (Total Revenue, Average ROI, Blockbusters, High Quality Profit)
 - Cinematic DNA Galaxy scatter plot
 - Genre and Budget tier slicers
-* input image: <img src="./images/Scatterplot.png" style="border: 2px solid black"/>
-* input image: <img src="./images/Slicers.png" style="border: 2px solid black"/>
+*  <img src="./images/Scatterplot.png" style="border: 2px solid black"/>
+*  <img src="./images/Slicers.png" style="border: 2px solid black"/>
 
 **View 2: Revenue Analysis Page**
 - Decomposition tree (Genre → Month → Budget → Runtime)
 - Revenue trend line chart
 - Top 10 movies table
-* input image: <img src="./images/Decomposition.png" style="border: 2px solid black"/>
+*  <img src="./images/Decomposition.png" style="border: 2px solid black"/>
 
 **View 3: Strategic Timing Page**
 - Genre × Month heatmap
 - Seasonal comparison bar chart
 - Release calendar visualization
-* input image: <img src="./images/Heatmap.png" style="border: 2px solid black"/>
+* <img src="./images/Heatmap.png" style="border: 2px solid black"/>
 
 ### B.2 Supporting Visualizations
 
 
 **Figure B.1:** Python-generated hexbin plot showing density aggregation
-* input image: <img src="./images/Hexbin.png" style="border: 2px solid black"/>
+*  <img src="./images/Hexbin.png" style="border: 2px solid black"/>
 
 
 ---
